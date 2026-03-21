@@ -11,7 +11,8 @@ More workspaces will be added over time.
 
 | Task | Go to | Read | Skills |
 |------|-------|------|--------|
-| LinkedIn post (write, brainstorm, edit) | /linkedin | CONTEXT.md, style-guide.md | — |
+| LinkedIn (any) | /linkedin | CONTEXT.md | — |
+| LinkedIn post (write, brainstorm, edit) | /linkedin/posting | CONTEXT.md, style-guide/, feedback/ | — |
 
 ## Naming Conventions
 - Drafts and posts: `YYYY-MM-DD_short-topic.md` (e.g., `2026-03-20_ai-workspace-setup.md`)

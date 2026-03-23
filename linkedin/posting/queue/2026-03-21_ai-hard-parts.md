@@ -2,14 +2,36 @@ Everybody says "AI won't replace you, a person using AI will."
 
 Cool. But I don't think people have actually sat with what that means yet.
 
-Because if building is nearly free now, then the only things that matter are the things AI is worst at. Getting someone's attention. Making your product click in the first 30 seconds. Giving people a reason to come back tomorrow.
+Building is nearly free now. Spin up a landing page in minutes. Generate a "decent" prototype over a weekend.
 
-I saw a video recently that laid this out really clearly. The argument was simple: marketing isn't a distribution problem. It's an interestingness problem. If nobody is organically talking about what you built, no amount of ad spend fixes that. Your onboarding isn't a design problem. It's a speed problem. How fast can someone hit the moment where they go "oh, wait, this is actually useful"? And retention isn't a feature problem. It's a depth problem. Can a power user still get value from this in six months?
+So the bottleneck moved.
 
-None of that is new. Everybody who builds things would read that list and say "yeah, obviously."
+The only things that matter now are the things AI is worst at.
 
-But here's what I think most people are missing. When building was slow and expensive, you could hide behind shipping speed. "We'll fix onboarding later, we need to ship the feature." Now there's no hiding. AI compressed the build cycle so much that if your product still isn't growing, it's because of one of those three things. Not your codebase. Not your velocity. The stuff you keep pushing to next quarter.
+Getting someone's attention.
 
-We deal with this at AltIndex. We have all this data, 25+ alternative sources mapped to thousands of stocks. Genuinely powerful stuff. But the gap between "powerful" and "useful to someone who just signed up" is where the actual work is. And no AI tool closes that gap for you. And I'll be honest, we're still tackling that every day.
+Making your product click in the first 30 seconds.
 
-I think a lot of builders are about to have an uncomfortable realization that the hard stuff they were putting off is now the only stuff that matters.
+Giving people a reason to come back tomorrow.
+
+If nobody is organically talking about what you built, no amount of ad spend fixes that.
+
+If users aren't hitting an "aha moment" fast, no new feature saves you.
+
+If power users outgrow you in a month, your foundation was wrong.
+
+Every builder reading this probably nodded along to all three.
+
+But here's what I think people skip past.
+
+When building was slow, you could hide behind shipping speed. "We'll fix onboarding later, we need to ship the feature."
+
+That excuse is gone now.
+
+If your product still isn't growing, the answer is sitting in one of those three areas. Not your codebase. Not your velocity. The stuff you keep pushing to next quarter.
+
+We're building AltIndex around this exact idea. 25+ alternative data sources mapped to thousands of stocks. The data is powerful, but we're still closing the gap between "powerful" and "useful in your first 30 seconds."
+
+That's the work.
+
+The hard parts builders kept putting off now matter more than everything else combined.
